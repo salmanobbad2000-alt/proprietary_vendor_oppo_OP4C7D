@@ -56,8 +56,6 @@ PRODUCT_COPY_FILES += \
     vendor/oppo/OP4C7D/proprietary/etc/permissions/vendor-oppo-engnative-engineer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/vendor-oppo-engnative-engineer.xml \
     vendor/oppo/OP4C7D/proprietary/etc/permissions/vendor-oppo-hardware.biometrics.fingerprintpay.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/vendor-oppo-hardware.biometrics.fingerprintpay.xml \
     vendor/oppo/OP4C7D/proprietary/etc/permissions/vendor-oppo-hardware.cryptoeng.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/vendor-oppo-hardware.cryptoeng.xml \
-    vendor/oppo/OP4C7D/proprietary/etc/permissions/privapp-permissions-mediatek.xml:system/etc/permissions/privapp-permissions-mediatek.xml \
-    vendor/oppo/OP4C7D/proprietary/etc/permissions/com.mediatek.ims.plugin.xml:system/etc/permissions/com.mediatek.ims.plugin.xml
 
 # Copy missing binaries
 PRODUCT_COPY_FILES += \
