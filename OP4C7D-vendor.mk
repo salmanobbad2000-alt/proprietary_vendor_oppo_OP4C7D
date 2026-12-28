@@ -1999,3 +1999,22 @@ PRODUCT_COPY_FILES += \
     vendor/oppo/OP4C7D/proprietary/vendor/res/sound/ringtone.wav:$(TARGET_COPY_OUT_VENDOR)/res/sound/ringtone.wav \
     vendor/oppo/OP4C7D/proprietary/vendor/res/sound/testpattern1.wav:$(TARGET_COPY_OUT_VENDOR)/res/sound/testpattern1.wav \
     vendor/oppo/OP4C7D/proprietary/vendor/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/ueventd.rc
+
+# Copy missing IMS and telephony jars
+PRODUCT_COPY_FILES += \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mediatek-telephony-base.jar:system/framework/mediatek-telephony-base.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mediatek-telephony-common.jar:system/framework/mediatek-telephony-common.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mediatek-ims-common.jar:system/framework/mediatek-ims-common.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mediatek-ims-extension-plugin.jar:system/framework/mediatek-ims-extension-plugin.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mediatek-common.jar:system/framework/mediatek-common.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mediatek-framework.jar:system/framework/mediatek-framework.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mediatek-framework-net.jar:system/framework/mediatek-framework-net.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mediatek-services.jar:system/framework/mediatek-services.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mediatek-telecom-common.jar:system/framework/mediatek-telecom-common.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/mtk-wifi-service.jar:system/framework/mtk-wifi-service.jar
+
+# Copy missing fingerprint jars
+PRODUCT_COPY_FILES += \
+    vendor/oppo/OP4C7D/proprietary/system/framework/android.frameworks.fingerprintservice-V1.0-java.jar:system/framework/android.frameworks.fingerprintservice-V1.0-java.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/vendor.oppo.hardware.biometrics.fingerprint-V2.1-java.jar:system/framework/vendor.oppo.hardware.biometrics.fingerprint-V2.1-java.jar \
+    vendor/oppo/OP4C7D/proprietary/system/framework/vendor.oppo.hardware.biometrics.fingerprintpay-V1.0-java.jar:system/framework/vendor.oppo.hardware.biometrics.fingerprintpay-V1.0-java.jar
